@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Output files (ảnh, file sinh ra)
+output/
+*.jpg
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
